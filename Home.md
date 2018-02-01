@@ -48,3 +48,9 @@ Our tasks are build and published in continuous (thanks to VSTS, and [@sandor](h
 
 ## How-to's
 - [Report an issue](https://github.com/marceloavf/github-tools-vsts/wiki/How-to-Report-an-issue)
+
+## Known Issues
+Please refer to our [wiki page](https://github.com/marceloavf/github-tools-vsts/wiki/Known-Issues)
+
+## Release Notes
+Please refer to our [release page on Github](https://github.com/marceloavf/github-tools-vsts/releases)
