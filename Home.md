@@ -43,7 +43,7 @@ Advanced Options include:
 > Modify will only be valid if the release has the same tag as the other one, and you have to allow Reuse Release or/and Reuse only Draft Release
 
 ## Install the extension to your account
-You can find the latest stable version of the VSTS Extension tasks on the Visual Studio Marketplace.
+You can find the latest stable version of the VSTS Extension tasks on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=marcelo-formentao.github-tools).
 
 ## Prerelease channel
 Our tasks are build and published in continuous (thanks to VSTS, and [@sandor](https://github.com/sandorfr) of course). If you are interested or want to contribute, you can ask us the access of the private prerelease extension to install it to your account. By definition, this prerelease extension could introduce breaking changes, or could be very unstable, so it is not recommended to use it for your builds and releases, but only for testing purposes.
