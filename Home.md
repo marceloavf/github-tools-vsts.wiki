@@ -15,6 +15,8 @@ GitHub Tool
 ## Create or Modify GitHub Release Task
 GitHub Tool Task provide full implementation to Create and Modify GitHub Release to Visual Studio Team Services Build and Release Management. Create or modify GitHub Release, allowing to upload assets, check manifest content and more.
 
+![task-create-modify-release](https://github.com/marceloavf/github-tools-vsts/blob/master/Extension/images/task-create-release.png)
+
 ![create-modify-release](https://github.com/marceloavf/github-tools-vsts/blob/master/Extension/images/create-release-options.png)
 
 Options include:
@@ -37,3 +39,12 @@ Advanced Options include:
 - **Skip Duplicated Assets:** Check to prevent the plugin to replace assets with the same name.
 - **Target Commitsh:** Specifies the commitsh value that determines where the Git tag is created from. Can be any branch or commit SHA. Defaults to the default branch of the repository.
 - **API URL:** Allow to use a custom API URL to connect to GitHub Enterprise instead of github.com. Defaults to 'https://api.github.com'.
+
+## Install the extension to your account
+You can find the latest stable version of the VSTS Extension tasks on the Visual Studio Marketplace.
+
+## Prerelease channel
+Our tasks are build and published in continuous (thanks to VSTS, and [@sandor](https://github.com/sandorfr) of course). If you are interested or want to contribute, you can ask us the access of the private prerelease extension to install it to your account. By definition, this prerelease extension could introduce breaking changes, or could be very unstable, so it is not recommended to use it for your builds and releases, but only for testing purposes.
+
+## How-to's
+- [Report an issue](https://github.com/marceloavf/github-tools-vsts/wiki/How-to-Report-an-issue)
