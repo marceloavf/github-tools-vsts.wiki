@@ -15,9 +15,9 @@ GitHub Tool
 ## Create or Modify GitHub Release Task
 GitHub Tool Task provide full implementation to Create and Modify GitHub Release to Visual Studio Team Services Build and Release Management. Create or modify GitHub Release, allowing to upload assets, check manifest content and more.
 
-![task-create-modify-release](https://github.com/marceloavf/github-tools-vsts/blob/master/Extension/images/task-create-release.png)
-
 ![create-modify-release](https://github.com/marceloavf/github-tools-vsts/blob/master/Extension/images/create-release-options.png)
+
+![task-create-modify-release](https://github.com/marceloavf/github-tools-vsts/blob/master/Extension/images/task-create-release.png)
 
 Options include:
 
