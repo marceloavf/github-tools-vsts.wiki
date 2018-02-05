@@ -42,6 +42,14 @@ Advanced Options include:
 
 > Modify will only be valid if the release has the same tag as the other one, and you have to allow Reuse Release or/and Reuse only Draft Release
 
+## Modify
+
+### Overwrite assets
+
+1. The release tag option should have the same tag of the release you want to change
+2. The assets should have the same name to replace.
+3. Leave unchecked `Skip Duplicated Assets` inside `Advanced` options.
+
 ## Install the extension to your account
 You can find the latest stable version of the VSTS Extension tasks on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=marcelo-formentao.github-tools).
 
