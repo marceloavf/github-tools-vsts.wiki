@@ -12,7 +12,7 @@ Before reporting an issue about these tasks, please follow the following steps:
   * Uninstalling and reinstalling the extension
   * Get debug logs
 
-* On the Build Definition, add or set the System.Debug variable to true
+* On the Build/Release Definition, add or set the System.Debug variable to true
 
 * Run the build again and copy the full logs for the step
 
