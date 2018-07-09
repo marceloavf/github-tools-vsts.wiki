@@ -1,5 +1,5 @@
 ## Get started
-Check our [repository home](https://github.com/marceloavf/github-tools-vsts#tasks-included) page to have more details about each task and options that allow you to use GitHub Tool.
+Check our [repository home page](https://github.com/marceloavf/github-tools-vsts#tasks-included) to have more details about each task and options that allow you to use GitHub Tool.
 
 ## Install the extension to your account
 You can find the latest stable version of the VSTS Extension tasks on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=marcelo-formentao.github-tools).
